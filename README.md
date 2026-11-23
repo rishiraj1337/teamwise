@@ -137,16 +137,17 @@ source .venv/bin/activate
 curl -sS https://bootstrap.pypa.io/get-pip.py -o /tmp/get-pip.py
 python /tmp/get-pip.py
 pip install -r requirements.txt
+uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload 
 ```
 Later on
 ```bash
 cd ~/Desktop/teamwise-git-main/teamwise/backend
 source .venv/bin/activate    # create venv first if .venv doesn't exist (see above)
 alembic upgrade head
-uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
+uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload 
 ```
 
-```bash
+<!-- ```bash
 cd backend
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
@@ -159,7 +160,7 @@ cd backend
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 alembic upgrade head
-uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
+uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload -->
 ```
 
 #### 3. Enterprise Ingestion Backend (Node.js)
